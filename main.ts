@@ -20,7 +20,8 @@ const entry =
   "BTC closes Dec 11 at $52,850 — post-Fed dip buyers defend the $50,000 reclaim and spot ETF inflows extend the bounce off the $40,833 low.";
 
 // The gate is strict: 1-160 UTF-8 characters, not only whitespace. Fail loudly
-// instead of writing an entry the scorer would refuse.
+// instead of writing an entry the scorer would refuse — a silent bad entry is
+// worse than a loud crash.
 if (entry.length < 1 || entry.length > 160 || !entry.trim()) {
   throw new Error(`entry is ${entry.length} characters, must be 1-160`);
 }

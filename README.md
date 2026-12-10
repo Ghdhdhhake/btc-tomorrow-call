@@ -17,7 +17,7 @@ Grounded in the real market as of Dec 10, 2026:
 - The Fed's rate decision landed Dec 10 at 03:00 CST: BTC dipped to $49,123 in the hour after the announcement, then recovered — dip buyers stepped in immediately.
 - Fear & Greed reads **5 (extreme fear)** even as price reclaims $50k, so the move is a positioning squeeze, not euphoria.
 
-The call is a conviction long: post-Fed dip buying plus spot ETF inflows extend the bounce, and $52,850 is the next supply shelf where the close lands.
+The call is a conviction long: post-Fed dip buying plus spot ETF inflows extend the bounce, and $52,850 is the next supply shelf where the close lands — a price, a direction, and a reason, with nothing left vague.
 
 ## Run
 
